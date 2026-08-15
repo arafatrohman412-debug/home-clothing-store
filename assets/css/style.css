@@ -684,6 +684,12 @@
   .bg-\[url\(\'\/assets\/img\/imgi_71_counter-bg\.png\'\)\] {
     background-image: url('/assets/img/imgi_71_counter-bg.png');
   }
+  .bg-\[url\(\'assets\/img\/abal\.jpg\'\)\] {
+    background-image: url('assets/img/abal.jpg');
+  }
+  .bg-\[url\(\'assets\/img\/imgi_71_counter-bg\.png\'\)\] {
+    background-image: url('assets/img/imgi_71_counter-bg.png');
+  }
   .bg-cover {
     background-size: cover;
   }
